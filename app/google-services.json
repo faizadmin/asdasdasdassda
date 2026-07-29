@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1053478023131",
+    "firebase_url": "https://otpsads-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "otpsads",
+    "storage_bucket": "otpsads.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053478023131:android:5b1c4988b91c2444c281fe",
+        "android_client_info": {
+          "package_name": "com.smsreader.telegram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSMcdJG1UxYq1qoy0EAomI_GjcsW2G1C0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
